@@ -1,0 +1,93 @@
+:root {
+  --bg: rgb(248, 250, 252);      
+  --card: rgb(255, 255, 255);   
+  --accent: rgb(11, 95, 255);    
+  --muted: rgb(107, 114, 128);   
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial;
+  background: linear-gradient(180deg, rgb(255, 255, 255), rgb(241, 245, 249)); 
+  color: rgb(15, 23, 42);        
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.player {
+  width: 360px;
+  background: var(--card);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(11, 95, 255, 0.08);
+}
+h1{
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+.now {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.meta #title {
+  font-weight: 700;
+}
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.controls button {
+  border: 0;
+  background: var(--accent);
+  color: rgb(255, 255, 255);
+  padding: 0.5rem 0.7rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 6px;
+}
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.progress input[type="range"] {
+  flex: 1;
+}
+.sliders {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+.playlist {
+  list-style: none;
+  padding: 0;
+  margin-top: 12px;
+  max-height: 140px;
+  overflow: auto;
+}
+.playlist li {
+  padding: 0.5rem;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  border: 1px solid rgb(238, 243, 251);  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.playlist li.playing {
+  background: linear-gradient(90deg, rgb(234, 242, 255), rgb(255, 255, 255)); 
+  border-color: rgb(207, 227, 255); 
+}
+.playlist button {
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+}

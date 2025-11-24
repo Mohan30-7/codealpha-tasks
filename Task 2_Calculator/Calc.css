@@ -1,0 +1,81 @@
+:root {
+  --bg: rgb(15, 23, 42);         
+  --screen: rgb(7, 16, 51);       
+  --btn: rgb(230, 238, 248);     
+  --accent: rgb(11, 95, 255);     
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial;
+  background: linear-gradient(180deg, rgb(11, 18, 32), rgb(7, 16, 51)); 
+  color: rgb(255, 255, 255);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.calc-wrap {
+  width: 340px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.6);
+}
+h1 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+}
+.screen {
+  background: rgb(7, 16, 51);       
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 1.6rem;
+  text-align: right;
+  margin-bottom: 12px;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 12px;
+}
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+button {
+  padding: 14px;
+  border-radius: 8px;
+  border: 0;
+  background: rgb(230, 238, 248);      
+  color: rgb(7, 16, 51);               
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button.op {
+  background: rgb(219, 231, 255);      
+}
+button.wide {
+  grid-column: span 2;
+}
+button.equals {
+  background: rgb(11, 95, 255);        
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+}
+.muted {
+  margin-top: 10px;
+  color: rgb(154, 167, 211);           
+  font-size: .85rem;
+  text-align: center;
+}
+@media (max-width: 380px) {
+  .calc-wrap {
+    width: 100%;
+  }
+}

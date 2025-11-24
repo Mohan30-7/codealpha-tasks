@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Music Player — Task 4</title>
+  <link rel="stylesheet" href="Music.css">
+</head>
+<body>
+  <main class="player">
+    <h1>Music Player</h1>
+    <div class="now">
+      <div class="meta">
+        <div id="title">Title</div>
+        <div id="artist" class="muted">Artist</div>
+      </div>
+      <div class="controls">
+        <button id="prev">⟨</button>
+        <button id="play">Play</button>
+        <button id="next">⟩</button>
+      </div>
+    </div>
+    <div class="progress" id="progressWrap">
+      <span id="current">0:00</span>
+      <input type="range" id="progress" min="0" max="100" value="0">
+      <span id="duration">0:00</span>
+    </div>
+    <div class="sliders">
+      <label>Volume <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8"></label>
+      <label><input type="checkbox" id="autoplay"> Autoplay</label>
+    </div>
+    <ul id="playlist" class="playlist">
+    </ul>
+  </main>
+  <audio id="audio"></audio>
+  <script src="Music.js"></script>
+</body>
+</html>

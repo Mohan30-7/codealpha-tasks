@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="Image.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Image Gallery</h1>
+    <div class="filters">
+      <button data-cat="all" class="active">All</button>
+      <button data-cat="nature">Nature</button>
+      <button data-cat="cities">Cities</button>
+      <button data-cat="animals">Animals</button>
+    </div>
+  </header>
+  <main class="container">
+    <section class="gallery-grid" id="galleryGrid">
+    </section>
+    <div class="nav-buttons">
+      <button id="prevBtn">Prev</button>
+      <button id="nextBtn">Next</button>
+    </div>
+  </main>
+  <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+    <button class="close" id="closeLb">X</button>
+    <img id="lbImage" src="" alt="">
+    <div class="lb-caption" id="lbCaption"></div>
+    <div class="lb-controls">
+      <button id="lbPrev">Prev</button>
+      <button id="lbNext">Next</button>
+    </div>
+  </div>
+   <script src="Image.js"></script>
+</body>
+</html>
