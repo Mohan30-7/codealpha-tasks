@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/gallery", "destination": "/Task 1_Image Gallery/Image.html" },
+    { "source": "/calculator", "destination": "/Task 2_Calculator/Calc.html" },
+    { "source": "/music", "destination": "/Task 4_Music Player/Music.html" }
+  ]
+}
